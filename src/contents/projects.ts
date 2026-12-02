@@ -80,8 +80,8 @@ export const projects: Project[] = [
     status: "Live Production",
   },
   {
-    id: "anchal-ecommerce",
-    title: "ANCHAL — Handloom Boutique & Studio CMS",
+    id: "saari-ecommerce",
+    title: "SAARI.COM — Handloom Boutique & Studio CMS",
     subtitle: "Handloom Silk Storefront & Custom Studio Admin CMS",
     description:
       "Full-featured e-commerce storefront and custom Admin Studio CMS for ANCHAL, featuring a 3-tier data access layer, TipTap rich text, S3 presigned media pipeline, WhatsApp concierge, and Fonepay/COD checkout.",
@@ -106,8 +106,8 @@ export const projects: Project[] = [
     ],
     category: "fullstack",
     githubLink: "https://github.com/prashantsingh55/Anchal_Ecommerce",
-    demoLink: "https://anchal-ecommerce.vercel.app/",
-    image: "/projects/anchal-ecommerce.png",
+    demoLink: "https://saari-ecommerce.vercel.app/",
+    image: "/projects/saari-ecommerce.png",
     featured: true,
     year: "2026",
     metrics: "Admin Studio CMS • S3 & Fonepay",
