@@ -107,7 +107,7 @@ export const projects: Project[] = [
     category: "fullstack",
     githubLink: "https://github.com/prashantsingh55/Anchal_Ecommerce",
     demoLink: "https://saari-ecommerce.vercel.app/",
-    image: "/projects/saari-ecommerce.png",
+    image: "/projects/anchal-ecommerce.png",
     featured: true,
     year: "2026",
     metrics: "Admin Studio CMS • S3 & Fonepay",
